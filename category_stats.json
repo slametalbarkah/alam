@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-28T11:26:16+07:00",
+  "total_articles": 314,
+  "by_category": {
+    "General": 289,
+    "Hardware & Chips": 1,
+    "AI & Tech": 6,
+    "Business & Policy": 17,
+    "Gadgets": 1
+  },
+  "top_sources": {
+    "Sciencedaily": 85,
+    "Scientificamerican": 15,
+    "Earth": 14,
+    "Outdoorlife": 14,
+    "Grist": 14,
+    "Mongabay": 11,
+    "Wetlands": 11,
+    "Co": 10,
+    "Focusingonwildlife": 10,
+    "Oceana": 10,
+    "Org": 10,
+    "Coral": 10,
+    "Activewild": 10,
+    "Insideclimatenews": 9,
+    "Backpacker": 9
+  }
+}
