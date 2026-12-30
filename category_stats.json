@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-29T22:38:19+07:00",
-  "total_articles": 424,
+  "generated_at": "2026-12-30T07:16:38+07:00",
+  "total_articles": 492,
   "by_category": {
-    "General": 394,
-    "AI & Tech": 10,
-    "Business & Policy": 18,
-    "Hardware & Chips": 1,
-    "Gadgets": 1
+    "General": 454,
+    "AI & Tech": 15,
+    "Gadgets": 2,
+    "Business & Policy": 20,
+    "Hardware & Chips": 1
   },
   "top_sources": {
-    "Sciencedaily": 94,
-    "Earth": 58,
-    "Mongabay": 32,
-    "Scientificamerican": 23,
-    "Outdoorlife": 18,
+    "Sciencedaily": 97,
+    "Earth": 72,
+    "Nature": 39,
+    "Mongabay": 37,
+    "Scientificamerican": 25,
+    "Outdoorlife": 22,
     "Grist": 15,
+    "Co": 14,
     "Insideclimatenews": 14,
-    "Co": 13,
     "Backpacker": 12,
     "Carbonbrief": 12,
     "Wetlands": 11,
     "Focusingonwildlife": 10,
     "Oceana": 10,
-    "Org": 10,
-    "Coral": 10
+    "Org": 10
   }
 }
