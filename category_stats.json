@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-30T07:16:38+07:00",
-  "total_articles": 492,
+  "generated_at": "2026-12-30T13:06:49+07:00",
+  "total_articles": 499,
   "by_category": {
-    "General": 454,
+    "General": 459,
+    "Business & Policy": 22,
     "AI & Tech": 15,
     "Gadgets": 2,
-    "Business & Policy": 20,
     "Hardware & Chips": 1
   },
   "top_sources": {
-    "Sciencedaily": 97,
-    "Earth": 72,
+    "Sciencedaily": 98,
+    "Earth": 75,
+    "Mongabay": 40,
     "Nature": 39,
-    "Mongabay": 37,
     "Scientificamerican": 25,
     "Outdoorlife": 22,
     "Grist": 15,

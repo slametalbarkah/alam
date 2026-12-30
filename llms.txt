@@ -10,6 +10,13 @@
 - [JSON Feed](https://slametalbarkah.github.io/alam/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [Giving our journalism a life beyond publication](https://slametalbarkah.github.io/alam/artikel/giving-our-journalism-a-life-beyond-publication-495.html) (2026-12-30T11:28:04+07:00)
+- [EU antideforestation law goes into effect — finally](https://slametalbarkah.github.io/alam/artikel/eu-antideforestation-law-goes-into-effect-finally-498.html) (2026-12-30T11:12:21+07:00)
+- [Industry News: Scientists built a sharper way to predict local sea level rise for more than 1 billion coastal residents](https://slametalbarkah.github.io/alam/artikel/industry-news-scientists-built-a-sharper-way-to-predict-local-sea-493.html) (2026-12-30T09:00:00+07:00)
+- [Chemical vapors in nail salons can spike far above the workday average](https://slametalbarkah.github.io/alam/artikel/chemical-vapors-in-nail-salons-can-spike-far-above-the-workday-av-494.html) (2026-12-30T08:03:00+07:00)
+- [Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic, WWF warns](https://slametalbarkah.github.io/alam/artikel/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whale-499.html) (2026-12-30T08:01:23+07:00)
+- [Lobsters are reproducing in huge numbers, yet far fewer babies are surviving, and scientists think they found the reason](https://slametalbarkah.github.io/alam/artikel/lobsters-are-reproducing-in-huge-numbers-yet-far-fewer-babies-are-496.html) (2026-12-30T07:02:00+07:00)
+- [The zombie fungus that inspired “The Last of Us” has a disturbing new secret](https://slametalbarkah.github.io/alam/artikel/the-zombie-fungus-that-inspired-the-last-of-us-has-a-disturbing-n-497.html) (2026-12-30T06:18:10+07:00)
 - [How Yellowstone’s bison survive winter, from coats that keep snow from melting to heads that plow through it](https://slametalbarkah.github.io/alam/artikel/how-yellowstones-bison-survive-winter-from-coats-that-keep-snow-f-427.html) (2026-12-30T06:00:00+07:00)
 - [Your brain has a fast-track shortcut that sends screams straight to your fear center](https://slametalbarkah.github.io/alam/artikel/your-brain-has-a-fast-track-shortcut-that-sends-screams-straight--429.html) (2026-12-30T05:51:21+07:00)
 - [Industry News: Outdoor Life Once Published the Perspective of an Anti Hunter. It Still Serves as a Good Warning Today](https://slametalbarkah.github.io/alam/artikel/industry-news-outdoor-life-once-published-the-perspective-of-an-a-474.html) (2026-12-30T05:08:33+07:00)
@@ -203,10 +210,3 @@
 - [Tech Report: The Top 10 Hiking and Travel Stories Backpacker Told in 2026](https://slametalbarkah.github.io/alam/artikel/tech-report-the-top-10-hiking-and-travel-stories-backpacker-told--303.html) (2026-12-24T19:02:05+07:00)
 - [Chimps give their friends special treatment](https://slametalbarkah.github.io/alam/artikel/chimps-give-their-friends-special-treatment-259.html) (2026-12-24T18:45:00+07:00)
 - [The 9 wildest animal discoveries of 2026](https://slametalbarkah.github.io/alam/artikel/the-9-wildest-animal-discoveries-of-2026-261.html) (2026-12-24T18:30:00+07:00)
-- [In 2026 scientists came the closest yet to creating artificial lifes](https://slametalbarkah.github.io/alam/artikel/in-2026-scientists-came-the-closest-yet-to-creating-artificial-li-264.html) (2026-12-24T18:00:00+07:00)
-- [Industry News: Scientists discover a surprisingly human trait in baboons](https://slametalbarkah.github.io/alam/artikel/industry-news-scientists-discover-a-surprisingly-human-trait-in-b-20.html) (2026-12-24T17:24:55+07:00)
-- [Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance](https://slametalbarkah.github.io/alam/artikel/hurricanes-in-hawaii-trigger-first-payouts-from-novel-coral-reef--50.html) (2026-12-24T17:00:00+07:00)
-- [In North Carolina, Millions in Future Environmental Grants Could Be Redirected to Public Schools](https://slametalbarkah.github.io/alam/artikel/in-north-carolina-millions-in-future-environmental-grants-could-b-60.html) (2026-12-24T16:55:00+07:00)
-- [“Nearly 700 taken in one day.” Dolphin slaughter in the Faroe Islands set to continue](https://slametalbarkah.github.io/alam/artikel/nearly-700-taken-in-one-day-dolphin-slaughter-in-the-faroe-island-190.html) (2026-12-24T12:00:08+07:00)
-- [A global urban typology supporting coordinated climate action](https://slametalbarkah.github.io/alam/artikel/a-global-urban-typology-supporting-coordinated-climate-action-455.html) (2026-12-24T07:00:00+07:00)
-- [Global coal mine methane and technological pathways to a 1.5 °C future](https://slametalbarkah.github.io/alam/artikel/global-coal-mine-methane-and-technological-pathways-to-a-15-c-fut-451.html) (2026-12-24T07:00:00+07:00)
