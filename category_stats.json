@@ -1,21 +1,21 @@
 {
-  "generated_at": "2027-01-01T07:03:15+07:00",
-  "total_articles": 622,
+  "generated_at": "2027-01-01T13:25:34+07:00",
+  "total_articles": 630,
   "by_category": {
-    "General": 577,
+    "General": 585,
     "AI & Tech": 17,
     "Business & Policy": 25,
     "Gadgets": 2,
     "Hardware & Chips": 1
   },
   "top_sources": {
-    "Earth": 127,
+    "Earth": 130,
     "Sciencedaily": 104,
-    "Mongabay": 63,
+    "Mongabay": 67,
     "Nature": 39,
     "Scientificamerican": 32,
     "Outdoorlife": 30,
-    "Co": 25,
+    "Co": 26,
     "Focusingonwildlife": 18,
     "Insideclimatenews": 17,
     "Backpacker": 16,
