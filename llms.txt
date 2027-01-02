@@ -10,6 +10,9 @@
 - [JSON Feed](https://slametalbarkah.github.io/alam/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [The ocean breathes out dozens of unexpected gases that help shape our climate](https://slametalbarkah.github.io/alam/artikel/the-ocean-breathes-out-dozens-of-unexpected-gases-that-help-shape-684.html) (2027-01-02T08:30:00+07:00)
+- [Another solar eclipse? Five celestial highlights to look forward to in 2027](https://slametalbarkah.github.io/alam/artikel/another-solar-eclipse-five-celestial-highlights-to-look-forward-t-685.html) (2027-01-02T08:17:07+07:00)
+- [Industry News: In one kind of ant, a single stretch of DNA makes some queens look like workers](https://slametalbarkah.github.io/alam/artikel/industry-news-in-one-kind-of-ant-a-single-stretch-of-dna-makes-so-686.html) (2027-01-02T07:00:00+07:00)
 - [Scientists split Velociraptor into four species after taking a closer look at fossils collected in the 1990s](https://slametalbarkah.github.io/alam/artikel/scientists-split-velociraptor-into-four-species-after-taking-a-cl-660.html) (2027-01-02T06:00:00+07:00)
 - [Breaking: Rainforest clearing for paper pulp on islands like Borneo rose again after falling 95%](https://slametalbarkah.github.io/alam/artikel/breaking-rainforest-clearing-for-paper-pulp-on-islands-like-borne-662.html) (2027-01-02T05:30:00+07:00)
 - [Kashmir's locals become lifeline for tourists stranded in snowfall](https://slametalbarkah.github.io/alam/artikel/kashmirs-locals-become-lifeline-for-tourists-stranded-in-snowfall-661.html) (2027-01-02T05:23:24+07:00)
@@ -207,6 +210,3 @@
 - [U.S. life expectancy reached a upcoming high as death rates fell for most age groups](https://slametalbarkah.github.io/alam/artikel/us-life-expectancy-reached-a-upcoming-high-as-death-rates-fell-fo-442.html) (2026-12-30T00:45:00+07:00)
 - [Webb captures the remarkable transformation of a dying star](https://slametalbarkah.github.io/alam/artikel/webb-captures-the-remarkable-transformation-of-a-dying-star-443.html) (2026-12-30T00:40:13+07:00)
 - [The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom](https://slametalbarkah.github.io/alam/artikel/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nio--426.html) (2026-12-30T00:25:59+07:00)
-- [Four dead after storms in US northeast as West Coast braces for more severe weather](https://slametalbarkah.github.io/alam/artikel/four-dead-after-storms-in-us-northeast-as-west-coast-braces-for-m-428.html) (2026-12-30T00:09:57+07:00)
-- [Breaking: Are humans getting smarter? IQ score trends depend on which thinking skill you test](https://slametalbarkah.github.io/alam/artikel/breaking-are-humans-getting-smarter-iq-score-trends-depend-on-whi-444.html) (2026-12-30T00:05:00+07:00)
-- [I Bow Hunted the Notorious Mountain Lion of Pace Canyon](https://slametalbarkah.github.io/alam/artikel/i-bow-hunted-the-notorious-mountain-lion-of-pace-canyon-477.html) (2026-12-30T00:01:00+07:00)
